@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QR Code Generator iFrame Demo</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #64748b;
+      --accent: #2563eb;
+      --accent-dark: #1d4ed8;
+      --soft: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(37, 99, 235, 0.35), transparent 35%),
+        radial-gradient(circle at top right, rgba(14, 165, 233, 0.25), transparent 30%),
+        linear-gradient(135deg, #020617 0%, #0f172a 55%, #111827 100%);
+      color: #fff;
+    }
+
+    header {
+      padding: 70px 20px 50px;
+      text-align: center;
+    }
+
+    header .badge {
+      display: inline-block;
+      margin-bottom: 18px;
+      padding: 8px 14px;
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: 999px;
+      color: #bfdbfe;
+      background: rgba(255,255,255,0.08);
+      font-size: 14px;
+      letter-spacing: 0.03em;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: clamp(36px, 6vw, 72px);
+      line-height: 1.05;
+      letter-spacing: -0.04em;
+    }
+
+    header p {
+      max-width: 760px;
+      margin: 22px auto 0;
+      color: #cbd5e1;
+      font-size: 20px;
+      line-height: 1.6;
+    }
+
+    main {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 20px 60px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-bottom: 28px;
+    }
+
+    .feature {
+      padding: 22px;
+      border: 1px solid rgba(255,255,255,0.14);
+      border-radius: 18px;
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 20px 50px rgba(0,0,0,0.22);
+    }
+
+    .feature strong {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 18px;
+    }
+
+    .feature span {
+      color: #cbd5e1;
+      line-height: 1.5;
+    }
+
+    .iframe-card {
+      overflow: hidden;
+      border-radius: 26px;
+      background: var(--card);
+      box-shadow:
+        0 30px 80px rgba(0,0,0,0.35),
+        0 0 0 1px rgba(255,255,255,0.16);
+    }
+
+    .iframe-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 18px 22px;
+      background: #f8fafc;
+      border-bottom: 1px solid var(--soft);
+      color: var(--text);
+    }
+
+    .window-dots {
+      display: flex;
+      gap: 8px;
+    }
+
+    .window-dots span {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #cbd5e1;
+    }
+
+    .iframe-title {
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .iframe-url {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    iframe {
+      display: block;
+      width: 100%;
+      height: 900px;
+      border: 0;
+      max-width: 100%;
+      background: #fff;
+    }
+
+    footer {
+      border-top: 1px solid rgba(255,255,255,0.12);
+      padding: 28px 20px;
+      text-align: center;
+      color: #94a3b8;
+      background: rgba(2, 6, 23, 0.6);
+    }
+
+    footer a {
+      color: #bfdbfe;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 900px) {
+      header {
+        padding-top: 50px;
+      }
+
+      .features {
+        grid-template-columns: 1fr;
+      }
+
+      .iframe-card-header {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      iframe {
+        height: 950px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="badge">Free embeddable QR code generator</div>
+    <h1>Create QR Codes<br>directly on your website.</h1>
+    <p>
+      Add a powerful QR code generator to any page with a simple iframe.
+      No complicated setup, no custom backend, just copy, paste, and use.
+    </p>
+  </header>
+
+  <main>
+    <section class="features">
+      <div class="feature">
+        <strong>Easy to embed</strong>
+        <span>Use one iframe snippet and place the QR generator wherever you need it.</span>
+      </div>
+
+      <div class="feature">
+        <strong>Responsive layout</strong>
+        <span>Designed to fit modern websites, landing pages, tools, and customer portals.</span>
+      </div>
+
+      <div class="feature">
+        <strong>Ready to use</strong>
+        <span>The generator loads directly from the iframe URL and works inside your page.</span>
+      </div>
+    </section>
+
+    <section class="iframe-card">
+      <div class="iframe-card-header">
+        <div>
+          <div class="iframe-title">Live QR Code Generator</div>
+          <div class="iframe-url">https://freeqrco.de/iframe.php?lang=en</div>
+        </div>
+
+        <div class="window-dots" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+
+      <iframe
+        src="https://freeqrco.de/iframe.php?lang=en"
+        width="100%"
+        height="900"
+        style="border:0; max-width:100%;"
+        loading="lazy">
+      </iframe>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      Embedded QR Code Generator powered by
+      <a href="https://freeqrco.de/iframe.php?lang=en" target="_blank" rel="noopener">freeqrco.de</a>
+    </p>
+  </footer>
+
+</body>
+</html>
