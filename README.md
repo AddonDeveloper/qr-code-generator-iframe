@@ -47,6 +47,57 @@ You can set the iframe language by adding the `lang` parameter to the iframe URL
   loading="lazy">
 </iframe>
 ```
+## Color Customization
+
+You can customize the primary color of the iframe by adding the `color_primary` parameter to the iframe URL.
+
+The color value must be a HEX color code without `#`.
+
+### Example: Dark Blue
+
+```html
+<iframe
+  src="https://freeqrco.de/iframe.php?lang=en&color_primary=00008B"
+  width="100%"
+  height="900"
+  style="border:0; max-width:100%;"
+  loading="lazy">
+</iframe>
+```
+
+### German Example
+
+```html
+<iframe
+  src="https://freeqrco.de/iframe.php?lang=de-DE&color_primary=00008B"
+  width="100%"
+  height="900"
+  style="border:0; max-width:100%;"
+  loading="lazy">
+</iframe>
+```
+
+### Color Examples
+
+| Color | HEX value | URL parameter |
+|---|---:|---|
+| Dark Blue | `00008B` | `color_primary=00008B` |
+| Black | `000000` | `color_primary=000000` |
+| Red | `FF0000` | `color_primary=FF0000` |
+| Green | `008000` | `color_primary=008000` |
+| Purple | `800080` | `color_primary=800080` |
+
+## URL Parameters
+
+You can combine language and color parameters:
+
+```text
+https://freeqrco.de/iframe.php?lang=en&color_primary=00008B
+```
+
+```text
+https://freeqrco.de/iframe.php?lang=de-DE&color_primary=00008B
+```
 
 ## Usage
 
