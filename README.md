@@ -119,3 +119,7 @@ You can adjust the height if your layout requires more or less space.
 ## License
 
 This project is licensed under the MIT License.
+
+## Docs
+
+https://freeqrco.de/docs/embed-a-qr-code-generator-on-your-website-with-an-iframe/
